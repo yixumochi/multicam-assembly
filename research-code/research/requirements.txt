@@ -1,6 +1,0 @@
-matplotlib
-numpy
-Pillow
-scikit-learn
-sentence-transformers
-torch

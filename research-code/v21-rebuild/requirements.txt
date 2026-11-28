@@ -1,6 +1,0 @@
-av
-numpy
-opencv-python
-Pillow
-rhino3dm
-scipy
