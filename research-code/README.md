@@ -1,5 +1,7 @@
 # MultiCam research code
 
+The current source and module guides are in the [standalone reproduction repository](https://github.com/yixumochi/multicam-reproduce/tree/main/research-code). This copy preserves the file links from the website repository.
+
 The website presents assembly case studies and their supporting evidence. This directory contains the processing and reproduction scripts.
 
 | Folder | Entry point |

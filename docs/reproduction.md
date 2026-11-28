@@ -1,5 +1,7 @@
 # Reproduce MultiCam results
 
+For the current Quick Start and instructions, open the [standalone reproduction repository](https://github.com/yixumochi/multicam-reproduce#quick-start).
+
 The public repository contains the website, published case media, observation boards, and the source of several processing workflows. The routes below state where each run starts and what it generates.
 
 | Route | Input | Output and verified scope |

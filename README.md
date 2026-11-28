@@ -10,7 +10,7 @@ MultiCam uses 15 timber assembly films to study how people and machines bring me
 
 [Find related actions](#actions-and-movement) · [Compare turning](#action-names-and-turning) · [Explore assembly space](#from-video-to-top-view) · [Inspect a joint](#local-assembly-observations)
 
-[Open the project website](https://yixumochi.github.io/multicam-assembly/) · [Browse all 15 cases](cases/README.md) · [Research code](research-code/README.md) · [Run a public example](#6-reproduction)
+[Open the project website](https://yixumochi.github.io/multicam-assembly/) · [Browse all 15 cases](cases/README.md) · [Research code and public examples](https://github.com/yixumochi/multicam-reproduce#quick-start)
 
 ## 2. Cases and evidence
 
@@ -76,19 +76,12 @@ Start with a film and its timeline, then pick the analysis that answers your que
 | Location | Contents |
 | --- | --- |
 | [cases/](cases/README.md) | The 15 case folders with published videos and drawings, plus links to case pages and PDFs. |
-| [research-code/](research-code/README.md) | Python workflows with module instructions for research analysis, boards, V01 mask refinement, V21 reconstruction, connector inference and training, and manuscript generation. |
-| [examples/](examples/) and [docs/reproduction.md](docs/reproduction.md) | Small verification scripts, links to example inputs, and the instructions and status for each workflow. |
+| [multicam-reproduce](https://github.com/yixumochi/multicam-reproduce) | Companion repository with Python workflows, public examples, and run instructions. |
 | [index.html](index.html), [action-pair-summary/](action-pair-summary/), [spatial/](spatial/), and [observation/](observation/) | Website source for timelines, action comparisons, space comparisons, and observation boards. Final PDFs are in [observation/boards/](observation/boards/). |
 | [video-to-top-view/](video-to-top-view/), [body_five/](body_five/), [media/](media/), [plates/](plates/), [runs/](runs/), and [analysis/](analysis/) | Method walkthroughs, visual evidence, source fragments, and saved analysis used by the site. |
 
 ## 6. Reproduction
 
-**Quick Start.** With Git and Python 3.11 or newer, run the public example. It checks the turning comparison and verifies 23 V22 drawing coordinates from saved image points.
+**Quick Start.** Use the companion code repository to recalculate the turning comparison and verify 23 V22 drawing coordinates. [Run the public example](https://github.com/yixumochi/multicam-reproduce#quick-start) · [Read the reproduction guide](https://github.com/yixumochi/multicam-reproduce/blob/main/docs/reproduction.md)
 
-```sh
-git clone https://github.com/yixumochi/multicam-assembly.git
-cd multicam-assembly
-python examples/verify_published_examples.py
-```
-
-To browse the website locally, run `python -m http.server 8000` from the checkout and open `http://localhost:8000/`. For original inputs and verified workflow runs, see the [reproduction guide](docs/reproduction.md).
+To browse this website locally, run `python -m http.server 8000` from this checkout and open `http://localhost:8000/`.
